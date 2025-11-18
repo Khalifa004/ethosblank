@@ -223,9 +223,9 @@ export default function DashboardPage() {
                   <Image
                     src="/hoodiebl.webp"
                     alt="Hoodie"
-                    width={350}
-                    height={350}
-                    className="object-contain w-full h-auto max-w-sm"
+                    width={250}
+                    height={250}
+                    className="object-contain w-full h-auto max-w-xs"
                     priority
                   />
                   {/* Artwork Information Overlay - Top Left */}
